@@ -1,6 +1,8 @@
 == Kernel ==
 
  * %linux
+ * %linux-main-modules
+ * %linux-main-signed
  * %linux-meta
  * %linux-signed
  * %linux-restricted-modules
@@ -12,13 +14,29 @@
  * %linux-hwe
  * %linux-meta-hwe
  * %linux-signed-hwe
+ * %linux-nvidia-bos
+ * %linux-main-modules-nvidia-bos
+ * %linux-main-signed-nvidia-bos
+ * %linux-meta-nvidia-bos
+ * %linux-signed-nvidia-bos
+ * %linux-restricted-modules-nvidia-bos
+ * %linux-restricted-signatures-nvidia-bos
+ * %linux-realtime
+ * %linux-main-modules-realtime
+ * %linux-main-signed-realtime
+ * %linux-meta-realtime
+ * %linux-signed-realtime
  * %linux-riscv
+ * %linux-main-modules-riscv
+ * %linux-main-signed-riscv
  * %linux-meta-riscv
  * %linux-allwinner
  * %linux-meta-allwinner
  * %linux-starfive
  * %linux-meta-starfive
  * %linux-raspi
+ * %linux-main-modules-raspi
+ * %linux-main-signed-raspi
  * %linux-meta-raspi
  * %linux-laptop
  * %linux-meta-laptop
@@ -37,12 +55,18 @@
  * /^linux-modules-extra-[0-9]+/
  * /^linux-objects-nvidia-[0-9]+/
  * /^linux-source-[0-9]+/
+ * /^linux-oem-[0-9]+/
+ * /^linux-main-modules-oem-[0-9]+/
+ * /^linux-main-signed-oem-[0-9]+/
+ * /^linux-meta-oem-[0-9]+/
+ * /^linux-signed-oem-[0-9]+/
+ * /^linux-restricted-modules-oem-[0-9]+/
+ * /^linux-restricted-signatures-oem-[0-9]+/
  * /^nvidia-firmware-[0-9]+/
  * kexec-tools
+ * linux-firmware-minimal
  * thermald
- * !linux-realtime
- * !linux-meta-realtime
- * !linux-signed-realtime
+ * ubuntu-realtime
 
 == Proprietary drivers ==
 

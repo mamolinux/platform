@@ -2,7 +2,7 @@ feature follow-recommends
 feature no-follow-build-depends
 required:
 minimal: required
-boot:
+boot: boot
 standard: minimal
 desktop-common: standard
 installer:
